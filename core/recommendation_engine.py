@@ -1,28 +1,3 @@
-"""
-recommendation_engine.py
-
-Final ML Cloud Deployment Recommendation Engine.
-
-Decision inputs:
-    1. Provider compatibility
-    2. Real pricing
-    3. Break-even analysis
-    4. Local ML model benchmark
-    5. Deployment strategy
-
-Important:
-    The local benchmark measures the ML model itself.
-    It does NOT represent cloud-provider performance.
-
-    Provider compatibility is based on documented
-    service capabilities/limits.
-
-    Provider cost comes from the project's pricing modules.
-
-    No artificial provider performance score is used
-    for provider selection.
-"""
-
 import joblib
 
 from core.cloud_provider_advisor import compare_cloud_providers
