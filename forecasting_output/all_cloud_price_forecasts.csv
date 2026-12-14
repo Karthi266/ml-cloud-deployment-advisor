@@ -1,0 +1,31 @@
+forecast_month,forecast_price,forecast_method,historical_observations,last_known_price,validation_mae,service,source_file,region,location,usage_type,sku,tier,unit,currency,instance_type,operating_system,tenancy,pricing_model
+2026-11-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2026-12-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2027-01-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2027-02-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2027-03-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2027-04-01,1.66667e-05,last_value_baseline,8,1.66667e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-1,Lambda-GB-Second,USD,,,,
+2026-11-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2026-12-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2027-01-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2027-02-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2027-03-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2027-04-01,1.5e-05,last_value_baseline,8,1.5e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-2,Lambda-GB-Second,USD,,,,
+2026-11-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2026-12-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2027-01-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2027-02-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2027-03-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2027-04-01,1.33334e-05,last_value_baseline,8,1.33334e-05,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Lambda-GB-Second,PHDF9YNAFR3HDSR8,Tier-3,Lambda-GB-Second,USD,,,,
+2026-11-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2026-12-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2027-01-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2027-02-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2027-03-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2027-04-01,2e-07,last_value_baseline,8,2e-07,0.0,Lambda,aws_lambda_price_history.csv,ap-south-1,Asia Pacific (Mumbai),APS3-Request,VPGUBFQ4KNZKMKGJ,,Request,USD,,,,
+2026-11-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand
+2026-12-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand
+2027-01-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand
+2027-02-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand
+2027-03-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand
+2027-04-01,0.0896,last_value_baseline,10,0.0896,0.0,EC2,aws_ec2_price_history.csv,ap-south-1,,,RUWAU5N3UGGM4SSN,,,USD,t3.large,Linux,Shared,On-Demand

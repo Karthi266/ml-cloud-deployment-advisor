@@ -1,0 +1,7 @@
+service,status,files_found,usable_files,series_forecasted,forecast_rows
+AWS Lambda,forecast_generated,1,1.0,4,24
+AWS EC2,forecast_generated,1,1.0,1,6
+Azure Functions,snapshot_only,1,1.0,0,0
+Azure Virtual Machines,missing_historical_data,0,,0,0
+Google Cloud Run,missing_historical_data,0,,0,0
+Google Compute Engine,missing_historical_data,0,,0,0
