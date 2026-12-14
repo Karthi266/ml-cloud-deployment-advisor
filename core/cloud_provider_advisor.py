@@ -1,24 +1,3 @@
-"""
-cloud_provider_advisor.py
-
-Evidence-based provider compatibility analysis.
-
-Providers:
-    - AWS Lambda
-    - Azure Functions
-    - Google Cloud Run
-
-This module does NOT assign artificial provider scores.
-It checks the workload against documented service capabilities
-and limits instead.
-
-The result can later be combined with:
-    - real pricing
-    - local ML benchmark
-    - break-even analysis
-    - actual cloud benchmark results
-"""
-
 import math
 
 
