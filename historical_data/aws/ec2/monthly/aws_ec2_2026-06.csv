@@ -1,0 +1,2 @@
+date,catalog_version,effective_until,sku,provider,service,region,instance_type,operating_system,tenancy,pricing_model,price_per_hour,currency,source
+2026-06-01,20260630192411,2026-07-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
