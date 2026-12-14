@@ -1,37 +1,3 @@
-"""
-break_even_engine.py
-
-Deployment strategy break-even analysis.
-
-Purpose:
-    Determine when a self-managed VM becomes economically
-    competitive with managed/serverless deployment.
-
-The engine uses:
-    - Current workload
-    - Current pricing modules
-    - VM monthly baseline
-    - Serverless variable cost
-
-It does NOT:
-    - invent provider performance scores
-    - claim cloud benchmark performance
-    - predict future pricing
-    - automatically migrate workloads
-
-Main idea:
-
-    Serverless cost = fixed/request-independent costs
-                      + variable request cost
-
-    VM cost = approximately fixed monthly infrastructure cost
-
-The break-even point is the request volume where:
-
-    Serverless Cost = VM Cost
-"""
-
-
 import math
 
 from pricing.cost_calculator import (
