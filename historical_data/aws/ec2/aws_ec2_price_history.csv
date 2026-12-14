@@ -1,0 +1,11 @@
+date,catalog_version,effective_until,sku,provider,service,region,instance_type,operating_system,tenancy,pricing_model,price_per_hour,currency,source
+2026-01-01,20260129082055,2026-02-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-02-01,20260227155715,2026-03-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-03-01,20260326154455,2026-04-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-04-01,20260429185429,2026-05-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-05-01,20260529053858,2026-06-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-06-01,20260630192411,2026-07-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-07-01,20260728175247,2026-08-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-08-01,20260831181331,2026-09-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-09-01,20260925174521,2026-10-01T00:00:00Z,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
+2026-10-01,20261008173825,,RUWAU5N3UGGM4SSN,AWS,EC2,ap-south-1,t3.large,Linux,Shared,On-Demand,0.0896000000,USD,AWS Official Price List
